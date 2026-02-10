@@ -1,0 +1,93 @@
+2026.02.10 16:47:33 INFO  Started: Metals version 1.6.5 in folders 'C:\Users\ushen\Desktop\UT\firstYear\ESI\esi' for client Visual Studio Code 1.108.0.
+2026.02.10 16:47:33 INFO  Memory monitor started
+2026.02.10 16:47:33 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.02.10 16:47:34 INFO  no build target found for C:\Users\ushen\Desktop\UT\firstYear\ESI\esi\src\main\java\demo\esi\EsiApplication.java. Using fallback presentation compiler.
+2026.02.10 16:47:37 WARN  no build target for: C:\Users\ushen\Desktop\UT\firstYear\ESI\esi\src\main\java\demo\esi\EsiApplication.java
+2026.02.10 16:47:37 INFO  no build target found for C:\Users\ushen\Desktop\UT\firstYear\ESI\esi\src\main\java\demo\esi\EsiApplication.java. Using fallback presentation compiler.
+февр. 10, 2026 4:47:38 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 8
+2026.02.10 16:47:38 INFO  no build target found for C:\Users\ushen\Desktop\UT\firstYear\ESI\esi\src\main\java\demo\esi\EsiApplication.java. Using fallback presentation compiler.
+2026.02.10 16:47:46 INFO  no build target found for C:\Users\ushen\Desktop\UT\firstYear\ESI\esi\src\main\java\demo\esi\EsiApplication.java. Using fallback presentation compiler.
+2026.02.10 16:47:46 INFO  no build target found for C:\Users\ushen\Desktop\UT\firstYear\ESI\esi\src\main\java\demo\esi\EsiApplication.java. Using fallback presentation compiler.
+2026.02.10 16:47:46 INFO  no build target found for C:\Users\ushen\Desktop\UT\firstYear\ESI\esi\src\main\java\demo\esi\EsiApplication.java. Using fallback presentation compiler.
+2026.02.10 16:47:49 INFO  no build target found for C:\Users\ushen\Desktop\UT\firstYear\ESI\esi\src\main\java\demo\esi\EsiApplication.java. Using fallback presentation compiler.
+2026.02.10 16:47:49 INFO  no build target found for C:\Users\ushen\Desktop\UT\firstYear\ESI\esi\src\main\java\demo\esi\EsiApplication.java. Using fallback presentation compiler.
+2026.02.10 16:47:49 INFO  no build target found for C:\Users\ushen\Desktop\UT\firstYear\ESI\esi\src\main\java\demo\esi\EsiApplication.java. Using fallback presentation compiler.
+2026.02.10 16:47:55 INFO  no build target found for C:\Users\ushen\Desktop\UT\firstYear\ESI\esi\src\main\java\demo\esi\EsiApplication.java. Using fallback presentation compiler.
+2026.02.10 16:47:55 INFO  no build target found for C:\Users\ushen\Desktop\UT\firstYear\ESI\esi\src\main\java\demo\esi\EsiApplication.java. Using fallback presentation compiler.
+2026.02.10 16:47:55 INFO  no build target found for C:\Users\ushen\Desktop\UT\firstYear\ESI\esi\src\main\java\demo\esi\EsiApplication.java. Using fallback presentation compiler.
+2026.02.10 16:48:02 WARN  no build target for: C:\Users\ushen\Desktop\UT\firstYear\ESI\esi\src\main\java\demo\esi\EsiApplication.java
+2026.02.10 16:48:02 INFO  no build target found for C:\Users\ushen\Desktop\UT\firstYear\ESI\esi\src\main\java\demo\esi\EsiApplication.java. Using fallback presentation compiler.
+2026.02.10 16:48:02 INFO  no build target found for C:\Users\ushen\Desktop\UT\firstYear\ESI\esi\src\main\java\demo\esi\EsiApplication.java. Using fallback presentation compiler.
+2026.02.10 16:48:02 INFO  no build target found for C:\Users\ushen\Desktop\UT\firstYear\ESI\esi\src\main\java\demo\esi\EsiApplication.java. Using fallback presentation compiler.
+2026.02.10 16:48:02 INFO  no build target found for C:\Users\ushen\Desktop\UT\firstYear\ESI\esi\src\main\java\demo\esi\EsiApplication.java. Using fallback presentation compiler.
+2026.02.10 16:48:04 INFO  no build target found for C:\Users\ushen\Desktop\UT\firstYear\ESI\esi\src\main\java\demo\esi\EsiApplication.java. Using fallback presentation compiler.
+2026.02.10 16:48:04 INFO  no build target found for C:\Users\ushen\Desktop\UT\firstYear\ESI\esi\src\main\java\demo\esi\EsiApplication.java. Using fallback presentation compiler.
+2026.02.10 16:48:04 INFO  no build target found for C:\Users\ushen\Desktop\UT\firstYear\ESI\esi\src\main\java\demo\esi\EsiApplication.java. Using fallback presentation compiler.
+2026.02.10 16:48:06 INFO  no build target found for C:\Users\ushen\Desktop\UT\firstYear\ESI\esi\src\main\java\demo\esi\EsiApplication.java. Using fallback presentation compiler.
+2026.02.10 16:48:06 INFO  no build target found for C:\Users\ushen\Desktop\UT\firstYear\ESI\esi\src\main\java\demo\esi\EsiApplication.java. Using fallback presentation compiler.
+2026.02.10 16:48:06 INFO  no build target found for C:\Users\ushen\Desktop\UT\firstYear\ESI\esi\src\main\java\demo\esi\EsiApplication.java. Using fallback presentation compiler.
+2026.02.10 16:48:17 INFO  no build target found for C:\Users\ushen\Desktop\UT\firstYear\ESI\esi\src\main\java\demo\esi\EsiApplication.java. Using fallback presentation compiler.
+2026.02.10 16:48:17 INFO  no build target found for C:\Users\ushen\Desktop\UT\firstYear\ESI\esi\src\main\java\demo\esi\EsiApplication.java. Using fallback presentation compiler.
+2026.02.10 16:48:17 INFO  no build target found for C:\Users\ushen\Desktop\UT\firstYear\ESI\esi\src\main\java\demo\esi\EsiApplication.java. Using fallback presentation compiler.
+2026.02.10 16:48:28 INFO  no build target found for C:\Users\ushen\Desktop\UT\firstYear\ESI\esi\src\main\java\demo\esi\EsiApplication.java. Using fallback presentation compiler.
+2026.02.10 16:48:32 INFO  no build target found for C:\Users\ushen\Desktop\UT\firstYear\ESI\esi\src\main\java\demo\esi\EsiApplication.java. Using fallback presentation compiler.
+2026.02.10 16:48:33 INFO  no build target found for C:\Users\ushen\Desktop\UT\firstYear\ESI\esi\src\main\java\demo\esi\EsiApplication.java. Using fallback presentation compiler.
+2026.02.10 16:48:43 INFO  Shutting down server
+2026.02.10 16:48:43 INFO  Memory monitor stopped
+2026.02.10 16:48:43 INFO  shutting down Metals
+2026.02.10 16:48:43 INFO  Exiting server
+2026.02.10 16:49:00 INFO  Started: Metals version 1.6.5 in folders 'C:\Users\ushen\Desktop\UT\firstYear\ESI\esi' for client Visual Studio Code 1.109.0.
+2026.02.10 16:49:01 INFO  Memory monitor started
+2026.02.10 16:49:02 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+февр. 10, 2026 4:49:03 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.02.10 16:49:07 INFO  no build target found for C:\Users\ushen\Desktop\UT\firstYear\ESI\esi\src\main\java\demo\esi\EsiApplication.java. Using fallback presentation compiler.
+2026.02.10 16:49:09 INFO  no build target found for C:\Users\ushen\Desktop\UT\firstYear\ESI\esi\src\main\java\demo\esi\EsiApplication.java. Using fallback presentation compiler.
+2026.02.10 16:49:11 INFO  no build target found for C:\Users\ushen\Desktop\UT\firstYear\ESI\esi\src\main\java\demo\esi\EsiApplication.java. Using fallback presentation compiler.
+2026.02.10 16:49:12 INFO  no build target found for C:\Users\ushen\Desktop\UT\firstYear\ESI\esi\src\main\java\demo\esi\EsiApplication.java. Using fallback presentation compiler.
+2026.02.10 16:49:13 INFO  no build target found for C:\Users\ushen\Desktop\UT\firstYear\ESI\esi\src\main\java\demo\esi\EsiApplication.java. Using fallback presentation compiler.
+2026.02.10 16:49:13 INFO  no build target found for C:\Users\ushen\Desktop\UT\firstYear\ESI\esi\src\main\java\demo\esi\EsiApplication.java. Using fallback presentation compiler.
+2026.02.10 16:49:13 INFO  no build target found for C:\Users\ushen\Desktop\UT\firstYear\ESI\esi\src\main\java\demo\esi\EsiApplication.java. Using fallback presentation compiler.
+2026.02.10 16:49:14 INFO  no build target found for C:\Users\ushen\Desktop\UT\firstYear\ESI\esi\src\main\java\demo\esi\EsiApplication.java. Using fallback presentation compiler.
+2026.02.10 16:49:14 INFO  no build target found for C:\Users\ushen\Desktop\UT\firstYear\ESI\esi\src\main\java\demo\esi\EsiApplication.java. Using fallback presentation compiler.
+2026.02.10 16:49:15 INFO  no build target found for C:\Users\ushen\Desktop\UT\firstYear\ESI\esi\src\main\java\demo\esi\EsiApplication.java. Using fallback presentation compiler.
+2026.02.10 16:49:15 INFO  no build target found for C:\Users\ushen\Desktop\UT\firstYear\ESI\esi\src\main\java\demo\esi\EsiApplication.java. Using fallback presentation compiler.
+2026.02.10 16:49:27 INFO  no build target found for C:\Users\ushen\Desktop\UT\firstYear\ESI\esi\src\main\java\demo\esi\EsiApplication.java. Using fallback presentation compiler.
+2026.02.10 16:49:31 INFO  no build target found for C:\Users\ushen\Desktop\UT\firstYear\ESI\esi\src\main\java\demo\esi\EsiApplication.java. Using fallback presentation compiler.
+февр. 10, 2026 4:49:31 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 30
+2026.02.10 16:49:31 INFO  no build target found for C:\Users\ushen\Desktop\UT\firstYear\ESI\esi\src\main\java\demo\esi\EsiApplication.java. Using fallback presentation compiler.
+2026.02.10 16:49:34 INFO  no build target found for C:\Users\ushen\Desktop\UT\firstYear\ESI\esi\src\main\java\demo\esi\EsiApplication.java. Using fallback presentation compiler.
+2026.02.10 16:49:34 INFO  no build target found for C:\Users\ushen\Desktop\UT\firstYear\ESI\esi\src\main\java\demo\esi\EsiApplication.java. Using fallback presentation compiler.
+2026.02.10 16:50:57 WARN  no build target for: C:\Users\ushen\Desktop\UT\firstYear\ESI\esi\src\main\java\demo\esi\EsiApplication.java
+2026.02.10 16:50:57 INFO  no build target found for C:\Users\ushen\Desktop\UT\firstYear\ESI\esi\src\main\java\demo\esi\EsiApplication.java. Using fallback presentation compiler.
+2026.02.10 16:51:00 INFO  Shutting down server
+2026.02.10 16:51:00 INFO  Memory monitor stopped
+2026.02.10 16:51:00 INFO  shutting down Metals
+2026.02.10 16:51:00 INFO  Exiting server
+2026.02.10 16:51:00 ERROR Unexpected error initializing server: 
+org.eclipse.lsp4j.jsonrpc.ResponseErrorException: Request window/showMessageRequest failed with message: Canceled
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.handleResponse(RemoteEndpoint.java:220)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.consume(RemoteEndpoint.java:204)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.handleMessage(StreamMessageProducer.java:185)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.listen(StreamMessageProducer.java:97)
+	at org.eclipse.lsp4j.jsonrpc.json.ConcurrentMessageProcessor.run(ConcurrentMessageProcessor.java:114)
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.lang.Thread.run(Thread.java:1583)
+
+2026.02.10 16:51:14 INFO  Started: Metals version 1.6.5 in folders 'C:\Users\ushen\Desktop\UT\firstYear\ESI\esi' for client Visual Studio Code 1.109.0.
+2026.02.10 16:51:14 INFO  Memory monitor started
+2026.02.10 16:51:15 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.02.10 16:51:16 INFO  no build target found for C:\Users\ushen\Desktop\UT\firstYear\ESI\esi\src\main\java\demo\esi\EsiApplication.java. Using fallback presentation compiler.
+февр. 10, 2026 4:51:22 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 10
+февр. 10, 2026 4:51:22 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 13
+февр. 10, 2026 4:51:22 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 14
+2026.02.10 16:51:22 INFO  no build target found for C:\Users\ushen\Desktop\UT\firstYear\ESI\esi\src\main\java\demo\esi\EsiApplication.java. Using fallback presentation compiler.
+2026.02.10 16:51:24 INFO  no build target found for C:\Users\ushen\Desktop\UT\firstYear\ESI\esi\src\main\java\demo\esi\EsiApplication.java. Using fallback presentation compiler.
